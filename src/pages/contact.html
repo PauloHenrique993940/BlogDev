@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | devsource</title>
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .contact-header { padding: 100px 0 60px; border-bottom: 1px solid var(--accents-2); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; padding: 80px 0; }
+        .info-section h2 { font-size: 2rem; font-weight: 700; margin-bottom: 20px; letter-spacing: -1px; }
+        .info-section p { color: var(--accents-5); margin-bottom: 40px; }
+        .contact-item { display: flex; align-items: center; gap: 20px; margin-bottom: 30px; }
+        .contact-item i { color: var(--primary); font-size: 1.2rem; }
+        .contact-item div h4 { font-size: 0.9rem; font-weight: 600; color: var(--fg); }
+        .contact-item div p { color: var(--accents-5); margin-bottom: 0; font-size: 0.9rem; }
+        
+        .form-section { background: var(--accents-1); border: 1px solid var(--accents-2); padding: 40px; border-radius: 12px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--accents-5); margin-bottom: 8px; text-transform: uppercase; }
+        .form-group input, .form-group textarea, .form-group select {
+            width: 100%; background: var(--bg); border: 1px solid var(--accents-2); border-radius: 6px; 
+            padding: 12px; color: var(--fg); font-family: var(--font-sans); outline: none; transition: 0.2s;
+        }
+        .form-group input:focus, .form-group textarea:focus { border-color: var(--primary); }
+        .error-message { color: var(--error); font-size: 0.75rem; margin-top: 5px; font-weight: 500; }
+
+        @media (max-width: 768px) { .contact-grid { grid-template-columns: 1fr; gap: 40px; } }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Início</a></li>
+                <li><a href="./menu.html">Artigos</a></li>
+                <li><a href="./history.html">Sobre</a></li>
+                <li><a href="#" class="active">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="contact-header">
+            <h1 style="font-size: 4rem; font-weight: 800; letter-spacing: -3px;">Fale com a gente.</h1>
+        </header>
+
+        <div class="contact-grid">
+            <section class="info-section">
+                <h2>Bora trocar uma ideia?</h2>
+                <p>Tem alguma sugestão de artigo, dúvida sobre hardware ou quer anunciar no blog? Nossa equipe está pronta para responder.</p>
+                
+                <div class="contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+                    <div>
+                        <h4>E-mail</h4>
+                        <p>contato@devsource.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-code-branch"></i>
+                    <div>
+                        <h4>Colaborações</h4>
+                        <p>Github/devsource-blog</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fa-solid fa-code"></i>
+                    <div>
+                        <h4>Code session</h4>
+                        <p>Disponível para parcerias técnicas.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="form-section">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Nome Completo</label>
+                        <input type="text" id="nome" placeholder="Seu nome">
+                    </div>
+                    <div class="form-group">
+                        <label>E-mail</label>
+                        <input type="email" id="email" placeholder="seu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Assunto</label>
+                        <select id="assunto">
+                            <option value="duvida">Dúvidas Técnicas</option>
+                            <option value="sugestao">Sugestão de Post</option>
+                            <option value="parceria">Parcerias</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Mensagem</label>
+                        <textarea id="mensagem" rows="5" placeholder="Como podemos ajudar?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Enviar Mensagem</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copyright">&copy; 2026 devsource. Todos os direitos reservados. 💻</p>
+        </div>
+    </footer>
+
+</body>
+</html>

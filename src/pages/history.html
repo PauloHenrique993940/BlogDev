@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre o Autor | DevSource</title>
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .about-header { padding: 100px 0 60px; border-bottom: 1px solid var(--accents-2); }
+        .main-profile { padding: 80px 0; display: grid; grid-template-columns: 350px 1fr; gap: 80px; }
+        
+        /* Sidebar Styles */
+        .profile-sidebar { position: sticky; top: 120px; height: fit-content; }
+        .profile-img { width: 100%; border-radius: 16px; border: 1px solid var(--accents-2); margin-bottom: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+        .social-links { display: flex; gap: 15px; justify-content: center; margin-bottom: 30px; }
+        .social-link { width: 45px; height: 45px; display: flex; align-items: center; justify-content: center; background: var(--accents-1); border: 1px solid var(--accents-2); border-radius: 8px; color: var(--fg); transition: 0.2s; text-decoration: none; }
+        .social-link:hover { border-color: var(--primary); color: var(--primary); transform: translateY(-3px); }
+
+        /* Content Styles */
+        .bio-title { font-size: 3rem; font-weight: 800; letter-spacing: -2px; margin-bottom: 10px; }
+        .bio-subtitle { color: var(--primary); font-family: var(--font-mono); font-size: 1.1rem; margin-bottom: 40px; display: block; }
+        .bio-text { font-size: 1.15rem; color: var(--accents-5); line-height: 1.8; margin-bottom: 60px; }
+
+        /* Section Headings */
+        .section-label { font-family: var(--font-mono); font-size: 0.8rem; color: var(--primary); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; display: block; }
+        .sub-section { margin-bottom: 80px; }
+        .sub-section h2 { font-size: 2rem; font-weight: 700; margin-bottom: 30px; letter-spacing: -1px; }
+
+        /* Tech Stack */
+        .tech-stack { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+        .tech-tag { background: var(--accents-1); border: 1px solid var(--accents-2); padding: 8px 16px; border-radius: 6px; font-family: var(--font-mono); font-size: 0.85rem; color: var(--fg); display: flex; align-items: center; gap: 8px; }
+
+        /* Timeline / Education */
+        .timeline { border-left: 1px solid var(--accents-2); padding-left: 30px; margin-left: 10px; }
+        .timeline-item { position: relative; margin-bottom: 40px; }
+        .timeline-item::before { content: ""; position: absolute; left: -35.5px; top: 5px; width: 10px; height: 10px; background: var(--primary); border-radius: 50%; box-shadow: 0 0 10px var(--primary); }
+        .timeline-date { font-family: var(--font-mono); font-size: 0.85rem; color: var(--accents-4); margin-bottom: 5px; display: block; }
+        .timeline-title { font-weight: 700; font-size: 1.1rem; margin-bottom: 5px; }
+        .timeline-desc { color: var(--accents-5); font-size: 0.95rem; }
+
+        /* Projects List */
+        .project-list { display: grid; grid-template-columns: 1fr; gap: 20px; }
+        .project-item { background: var(--accents-1); border: 1px solid var(--accents-2); padding: 30px; border-radius: 12px; transition: 0.3s; }
+        .project-item:hover { border-color: var(--primary); }
+        .project-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 15px; }
+        .project-tech { font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary); }
+
+        @media (max-width: 1024px) {
+            .main-profile { grid-template-columns: 1fr; gap: 40px; }
+            .profile-sidebar { position: relative; top: 0; text-align: center; }
+            .profile-img { max-width: 300px; margin: 0 auto 30px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Início</a></li>
+                <li><a href="./menu.html">Artigos</a></li>
+                <li><a href="#" class="active">Sobre</a></li>
+                <li><a href="./contact.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="about-header">
+            <h1 style="font-size: 4.5rem; font-weight: 800; letter-spacing: -4px;">Engenharia <br>& Experiência.</h1>
+        </header>
+
+        <div class="main-profile">
+            <!-- SIDEBAR -->
+            <aside class="profile-sidebar">
+                <img src="https://avatars.githubusercontent.com/u/142422414?v=4" class="profile-img" alt="Paulo Henrique">
+                <div class="social-links">
+                    <a href="https://github.com/PauloHenrique993940" class="social-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/paulohenriquefranca/" class="social-link" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://paulohenrique993940.github.io/Paulo-Portfolio/" class="social-link" title="Portfólio"><i class="fa-solid fa-code"></i></a>
+                </div>
+                
+                <span class="section-label">Core Stack</span>
+                <div class="tech-stack" style="justify-content: center; margin-bottom: 40px;">
+                    <div class="tech-tag"><i class="fa-brands fa-react"></i> React</div>
+                    <div class="tech-tag">TypeScript</div>
+                    <div class="tech-tag"><i class="fa-brands fa-js"></i> JavaScript</div>
+                    <div class="tech-tag"><i class="fa-brands fa-html5"></i> HTML5/CSS3</div>
+                    <div class="tech-tag"><i class="fa-brands fa-git-alt"></i> Git</div>
+                </div>
+
+                <div class="info-block" style="text-align: center; border-top: 1px solid var(--accents-2); padding-top: 30px;">
+                    <p style="font-size: 0.85rem; color: var(--accents-4);">Localização: Salvador - Bahia</p>
+                    <p style="font-size: 0.85rem; color: var(--accents-4);">E-mail: paulohenriqueferreirafranca2@gmail.com</p>
+                </div>
+            </aside>
+
+            <!-- MAIN CONTENT -->
+            <section class="profile-main-content">
+                <h2 class="bio-title">Paulo Henrique França</h2>
+                <span class="bio-subtitle">Frontend Engineer • ADS • Software Engineering student</span>
+                
+                <p class="bio-text">
+                    Desenvolvedor Front-End apaixonado por construir aplicações web escaláveis e acessíveis. Minha jornada é marcada por uma transição estratégica da coordenação operacional para a engenharia de software, onde aplico um perfil analítico para resolver problemas complexos e otimizar a experiência do usuário. Acredito na tecnologia como ponte para soluções humanizadas e eficientes.
+                </p>
+
+                <!-- EXPERIÊNCIA -->
+                <div class="sub-section">
+                    <span class="section-label">01. Trajetória Profissional</span>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">2020 — 2025</span>
+                            <h3 class="timeline-title">Coordenador IV • Secretaria da Segurança Pública</h3>
+                            <p class="timeline-desc">Liderança de processos logísticos e patrimoniais. Desenvolvimento de ferramentas estratégicas de análise de dados e gestão de ativos, promovendo agilidade na tomada de decisão institucional.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">2024 — Atualmente</span>
+                            <h3 class="timeline-title">Software Developer (Freelance/Open Source)</h3>
+                            <p class="timeline-desc">Foco na criação de SPAs modernas, consumo de APIs REST e implementação de arquiteturas modulares utilizando o ecossistema React.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EDUCAÇÃO -->
+                <div class="sub-section">
+                    <span class="section-label">02. Educação & Certificações</span>
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="timeline-date">Conclusão 2029</span>
+                            <h3 class="timeline-title">Bacharelado em Engenharia de Software</h3>
+                            <p class="timeline-desc">Estácio de Sá</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">Conclusão 2026</span>
+                            <h3 class="timeline-title">Pós-Graduação em Desenvolvimento Front-End</h3>
+                            <p class="timeline-desc">Anhanguera</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="timeline-date">Formado em 2024</span>
+                            <h3 class="timeline-title">Técnologo em Análise e Desenvolvimento de Sistemas</h3>
+                            <p class="timeline-desc">Unifatecie</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJETOS -->
+                <div class="sub-section">
+                    <span class="section-label">03. Projetos Selecionados</span>
+                    <div class="project-list">
+                        <div class="project-item">
+                            <div class="project-header">
+                                <h4>SyntaxWear</h4>
+                                <span class="project-tech">React • TypeScript • TanStack</span>
+                            </div>
+                            <p class="timeline-desc">Plataforma de E-commerce escalável com gerenciamento global de estado e persistência local. Foco total em performance e responsividade.</p>
+                        </div>
+                        <div class="project-item">
+                            <div class="project-header">
+                                <h4>Cyberbot</h4>
+                                <span class="project-tech">React • Advanced Hooks</span>
+                            </div>
+                            <p class="timeline-desc">Ambiente educacional de cibersegurança com terminal interativo e simulação de comandos em tempo real.</p>
+                        </div>
+                        <div class="project-item">
+                            <div class="project-header">
+                                <h4>Kanban Interativo</h4>
+                                <span class="project-tech">React • Drag-and-Drop</span>
+                            </div>
+                            <p class="timeline-desc">Sistema de gerenciamento de tarefas com movimentação fluida entre colunas e tipagem forte.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FILOSOFIA -->
+                <div class="sub-section">
+                    <span class="section-label">04. Filosofia de Trabalho</span>
+                    <div style="background: var(--accents-1); padding: 40px; border-radius: 12px; border: 1px solid var(--accents-2);">
+                        <p style="font-size: 1.2rem; font-style: italic; color: var(--fg); margin-bottom: 0;">
+                            "Busco aplicar conhecimentos técnicos aliados a uma abordagem humanizada para apoiar usuários e fortalecer a experiência digital, conectando tecnologia e produto de forma harmônica."
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- SEÇÃO DE FUNDADORES -->
+        <section class="founders-section" style="padding: 100px 0; border-top: 1px solid var(--accents-2); margin-top: 40px;">
+            <div class="section-header" style="text-align: left;">
+                <span class="section-label">Corporate</span>
+                <h2>Fundadores</h2>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 40px; margin-top: 40px;">
+                <div style="display: flex; align-items: center; gap: 20px;">
+                    <img src="https://avatars.githubusercontent.com/u/142422414?v=4" style="width: 80px; height: 80px; border-radius: 50%; border: 1px solid var(--accents-2);" alt="Founder">
+                    <div>
+                        <h4 style="margin-bottom: 5px;">Paulo Henrique</h4>
+                        <span style="color: var(--accents-4); font-family: var(--font-mono); font-size: 0.8rem;">CEO & Lead Engineer</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copyright">&copy; 2026 devsource. Todos os direitos reservados. 🚀</p>
+        </div>
+    </footer>
+
+</body>
+</html>

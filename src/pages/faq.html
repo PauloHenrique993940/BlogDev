@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | devsource</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Clicker+Script&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="../styles/faq.css">
+</head>
+<body>
+
+    <nav class="navbar-inner">
+        <div class="container nav-container">
+            <a href="../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Início</a></li>
+                <li><a href="./menu.html">Artigos</a></li>
+                <li><a href="./history.html">Sobre</a></li>
+                <li><a href="./faq.html" class="active">FAQ</a></li>
+                <li><a href="./contact.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="faq-hero">
+        <div class="container">
+            <span class="subtitle">Dúvidas comuns</span>
+            <h1>Perguntas Frequentes</h1>
+        </div>
+    </header>
+
+    <main class="faq-main">
+        <div class="container">
+            <div class="faq-list">
+                <!-- Pergunta 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como posso enviar um artigo para o blog?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Adoramos colaborações! Você pode enviar sua proposta de artigo através do nosso formulário de contato ou abrir um Pull Request em nosso repositório de rascunhos no GitHub.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>O conteúdo do devsource é gratuito?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! Todo o nosso conteúdo educacional, tutoriais e reviews são 100% gratuitos para a comunidade. Nossa missão é democratizar o conhecimento técnico e a cultura dev.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>O que é a DevLetter?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A DevLetter é nossa newsletter semanal onde enviamos um resumo dos melhores artigos, links úteis de tecnologia e recomendações de stacks especiais diretamente no seu e-mail.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quais as melhores stacks para quem programa?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Recomendamos stacks modernas e performáticas para o dia a dia. Se você precisa de foco intenso, ferramentas como o Neovim ou VS Code com extensões de produtividade oferecem um ambiente limpo e estimulante.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 5 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Vocês têm uma comunidade no Discord ou Slack?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sim! O link para o nosso servidor no Discord está disponível para todos os assinantes da DevLetter. Lá discutimos desde arquitetura de sistemas até configurações de ambiente.</p>
+                    </div>
+                </div>
+
+                <!-- Pergunta 6 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Como posso apoiar o blog?</span>
+                        <i class="fa-solid fa-plus"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>A melhor forma de nos apoiar é compartilhando nossos artigos com outros desenvolvedores e assinando nossa newsletter. Isso nos ajuda a crescer e continuar produzindo conteúdo de qualidade.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 devsource. Todos os direitos reservados. Feito com código e tecnologia.</p>
+        </div>
+    </footer>
+
+    <script>
+        const questions = document.querySelectorAll('.faq-question');
+        questions.forEach(q => {
+            q.addEventListener('click', () => {
+                const item = q.parentElement;
+                item.classList.toggle('active');
+                
+                const icon = q.querySelector('i');
+                if (item.classList.contains('active')) {
+                    icon.classList.replace('fa-plus', 'fa-minus');
+                } else {
+                    icon.classList.replace('fa-minus', 'fa-plus');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>

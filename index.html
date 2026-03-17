@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevSource | Repositório de Conhecimento Técnico</title>
+    <link rel="stylesheet" href="./src/styles/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="./index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="./index.html" class="active">Início</a></li>
+                <li><a href="./src/pages/menu.html">Artigos</a></li>
+                <li><a href="./src/pages/history.html">Sobre</a></li>
+                <li><a href="./src/pages/contact.html">Contato</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="./src/pages/login.html" class="btn btn-outline btn-sm">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1 class="hero-title">Onde o código se torna fonte.</h1>
+            <p class="hero-description">Artigos semanais sobre desenvolvimento de software, arquitetura de sistemas e infraestrutura moderna.</p>
+            <div class="hero-buttons">
+                <a href="./src/pages/menu.html" class="btn btn-primary">Explorar Código</a>
+                <a href="#recent" class="btn btn-outline">Ver Recentes</a>
+            </div>
+
+            <!-- Janela de Código -->
+            <div class="code-window">
+                <div class="window-header">
+                    <div class="dot red"></div>
+                    <div class="dot yellow"></div>
+                    <div class="dot green"></div>
+                </div>
+                <div class="window-body">
+                    <code style="display: block;">
+                        <span class="code-keyword">const</span> <span class="code-func">devSource</span> = {<br>
+                        &nbsp;&nbsp;mission: <span class="code-string">"Compartilhar conhecimento"</span>,<br>
+                        &nbsp;&nbsp;stack: [<span class="code-string">"Front-end"</span>, <span class="code-string">"Back-end"</span>, <span class="code-string">"Cloud"</span>],<br>
+                        &nbsp;&nbsp;isOpenSource: <span class="code-keyword">true</span><br>
+                        };<br><br>
+                        <span class="code-comment">// Iniciando a jornada técnica...</span><br>
+                        <span class="code-func">console</span>.log(<span class="code-string">"Ready to compile!"</span>);
+                    </code>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- SEÇÃO: PILARES -->
+        <section class="features">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Desenvolvimento</h3>
+                    <p>Tutoriais avançados de Front-end, Back-end e Mobile focados em escalabilidade.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-microchip"></i>
+                    <h3>Hardware</h3>
+                    <p>Análises técnicas de componentes, periféricos e setups de alta performance.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fa-solid fa-terminal"></i>
+                    <h3>Open Source</h3>
+                    <p>Contribuições, projetos e a cultura da comunidade de software livre.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ARTIGOS RECENTES -->
+        <section id="recent">
+            <div class="section-header">
+                <h2>Conteúdo em Destaque</h2>
+            </div>
+            <div class="menu-grid">
+                <!-- Artigo: Front-end -->
+                <a href="./src/pages/posts/frontend-2026.html" class="menu-card">
+                    <img src="./src/assets/trilhafront.jpg" alt="Trilha Front-end 2026">
+                    <h4 class="tech-react">Trilha Front-end 2026</h4>
+                    <p>Domine o esqueleto inteligente e o cérebro seguro das interfaces modernas.</p>
+                    <span class="btn-link">Acessar fonte &rarr;</span>
+                </a>
+                <!-- Artigo: Back-end -->
+                <a href="./src/pages/posts/backend-escalabilidade.html" class="menu-card">
+                    <img src="./src/assets/back.jpg" alt="Back-end Escalável">
+                    <h4 class="tech-node">Back-end em 2026</h4>
+                    <p>Construa motores de alta performance e APIs que suportam milhões de acessos.</p>
+                    <span class="btn-link">Acessar fonte &rarr;</span>
+                </a>
+                <!-- Artigo: Fullstack -->
+                <a href="./src/pages/posts/fullstack-setup-2026.html" class="menu-card">
+                    <img src="./src/assets/fullstack.png" alt="Fullstack Setup">
+                    <h4 class="tech-edge">Fullstack: Código e Foco</h4>
+                    <p>A união perfeita entre engenharia Full-stack e o workspace dos sonhos.</p>
+                    <span class="btn-link">Acessar fonte &rarr;</span>
+                </a>
+                <!-- Artigo: Hardware -->
+                <a href="./src/pages/posts/hardware-master.html" class="menu-card">
+                    <img src="./src/assets/handware].jpg" alt="Hardware Master">
+                    <h4 class="tech-js">Hardware Master 2026</h4>
+                    <p>O guia definitivo para CPUs, RAM e setups de alta performance.</p>
+                    <span class="btn-link">Acessar fonte &rarr;</span>
+                </a>
+                <!-- Artigo: Produtividade -->
+                <a href="./src/pages/posts/produtividade-dev.html" class="menu-card">
+                    <img src="./src/assets/vsocode.jpeg" alt="Produtividade Dev">
+                    <h4 class="tech-perf">Sistemas & Produtividade</h4>
+                    <p>Otimize seu workflow com IA e técnicas de Deep Work para elite dev.</p>
+                    <span class="btn-link">Acessar fonte &rarr;</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: NEWSLETTER -->
+        <section class="newsletter">
+            <div class="newsletter-box">
+                <h2>Assine a DevSource</h2>
+                <p>Receba atualizações técnicas e pull requests de conteúdo direto no seu e-mail.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="E-mail do desenvolvedor" class="newsletter-input"/>
+                    <button type="submit" class="btn btn-primary">Inscrever-se</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <ul class="footer-links">
+                <li><a href="./src/pages/menu.html">Artigos</a></li>
+                <li><a href="./src/pages/history.html">Sobre</a></li>
+                <li><a href="./src/pages/contact.html">Contato</a></li>
+                <li><a href="./src/pages/faq.html">FAQ</a></li>
+            </ul>
+            <p class="footer-copyright">&copy; 2026 devsource. Onde o conhecimento é aberto. 🚀</p>
+        </div>
+    </footer>
+
+</body>
+</html>

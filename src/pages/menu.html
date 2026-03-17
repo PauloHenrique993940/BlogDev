@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artigos | devsource</title>
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Início</a></li>
+                <li><a href="#" class="active">Artigos</a></li>
+                <li><a href="./history.html">Sobre</a></li>
+                <li><a href="./contact.html">Contato</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="./login.html" class="btn btn-outline" style="height: 35px; padding: 0 15px;">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header style="padding: 80px 0 40px; text-align: left; border-bottom: 1px solid var(--accents-2);">
+            <h1 style="font-size: 3rem; font-weight: 800; letter-spacing: -2px;">Todos os Artigos</h1>
+            <p style="color: var(--accents-5); font-size: 1.2rem; margin-top: 10px; margin-bottom: 30px;">Explore nossa biblioteca de conhecimento técnico e cultura dev.</p>
+            
+            <div class="menu-categories">
+                <button class="cat-btn active" data-filter="todos">Todos</button>
+                <button class="cat-btn" data-filter="codigo">Código</button>
+                <button class="cat-btn" data-filter="produtividade">Produtividade</button>
+                <button class="cat-btn" data-filter="setup">Setup</button>
+                <button class="cat-btn" data-filter="tech">Tech</button>
+            </div>
+        </header>
+
+        <section style="padding: 60px 0;">
+            <div class="menu-grid" id="productGrid">
+                <!-- Artigos inseridos dinamicamente -->
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copyright">&copy; 2026 devsource. Todos os direitos reservados. 💻</p>
+        </div>
+    </footer>
+
+    <script src="../script/cart.js"></script>
+</body>
+</html>

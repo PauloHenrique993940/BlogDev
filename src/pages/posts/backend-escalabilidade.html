@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Back-end em 2026 | devsource</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../../styles/global.css">
+    <link rel="stylesheet" href="../../styles/post.css">
+</head>
+<body>
+    <nav class="navbar-inner">
+        <div class="container nav-container">
+            <a href="../../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../../index.html">Início</a></li>
+                <li><a href="../menu.html">Artigos</a></li>
+                <li><a href="../history.html">Sobre</a></li>
+                <li><a href="../contact.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="post-container">
+        <header class="post-header">
+            <span class="post-meta">Sistemas • 16 Mar, 2026</span>
+            <h1>Back-end em 2026: O Guia de Escalabilidade</h1>
+        </header>
+
+        <img src="../../assets/back.jpg" class="post-hero-img" alt="Back-end Architecture">
+
+        <div class="post-content">
+            <p>Se o Front-end é o corpo, o Back-end é o motor. Em 2026, construir APIs rápidas e seguras exige o domínio de arquiteturas distribuídas e infraestrutura moderna.</p>
+
+            <h2 class="tech-node">1. Linguagens de Alta Performance</h2>
+            <p>A escolha da linguagem define a agilidade e a escala do seu projeto:</p>
+            <ul>
+                <li><strong class="tech-node">Node.js (TypeScript)</strong>: O rei da produtividade. Com o Bun ou Node 22+, ele é extremamente rápido para APIs de rede.</li>
+                <li><strong class="tech-go">Go (Golang)</strong>: A escolha para sistemas críticos e microsserviços pesados. Simples, rápido e com concorrência nativa imbatível.</li>
+                <li><strong class="tech-js">Rust</strong>: Para quando cada milissegundo conta. O novo padrão para ferramentas de infraestrutura.</li>
+            </ul>
+
+            <h2 class="tech-db">2. Bancos de Dados (Onde a Mágica Acontece)</h2>
+            <ul>
+                <li><strong class="tech-db">PostgreSQL</strong>: O banco relacional mais robusto do mundo. Essencial para consistência de dados.</li>
+                <li><strong class="tech-db">Redis</strong>: Camada de cache ultra-rápida. Sem ele, seu sistema não aguenta milhões de acessos.</li>
+                <li><strong class="tech-edge">MongoDB</strong>: Flexibilidade total para dados que mudam constantemente.</li>
+            </ul>
+
+            <h2 class="tech-cloud">3. Infraestrutura e Cloud (O Lar do Código)</h2>
+            <p>O código só é real quando está no ar:</p>
+            <ul>
+                <li><strong class="tech-cloud">Docker & Kubernetes</strong>: Empacote sua aplicação para que ela rode igual em qualquer lugar do mundo.</li>
+                <li><strong class="tech-cloud">Serverless</strong>: Rode código sem gerenciar servidores (AWS Lambda, Vercel Functions).</li>
+                <li><strong class="tech-cloud">Terraform</strong>: Infraestrutura como código. Configure seus servidores usando scripts.</li>
+            </ul>
+
+            <div class="code-block">
+                <span class="code-comment">// Exemplo de Handler em Go para alta performance</span><br>
+                <span class="code-keyword">func</span> <span class="code-func">main</span>() {<br>
+                &nbsp;&nbsp;http.<span class="code-func">HandleFunc</span>(<span class="code-string">"/v1/api"</span>, <span class="code-keyword">func</span>(w, r) {<br>
+                &nbsp;&nbsp;&nbsp;&nbsp;fmt.<span class="code-func">Fprint</span>(w, <span class="code-string">"Escalabilidade Ativa!"</span>)<br>
+                &nbsp;&nbsp;})<br>
+                }
+            </div>
+
+            <h2 class="tech-sec">4. Segurança e Mensageria</h2>
+            <ul>
+                <li><strong class="tech-sec">OAuth 2.0 & JWT</strong>: O padrão para autenticar usuários com segurança total.</li>
+                <li><strong class="tech-edge">Kafka & RabbitMQ</strong>: Sistemas de fila para que seu servidor não trave quando receber muitas tarefas ao mesmo tempo.</li>
+            </ul>
+
+            <h2 class="tech-edge">5. Microsserviços e Event-Driven</h2>
+            <p>Sistemas modernos são divididos para escalar de forma independente:</p>
+            <ul>
+                <li><strong class="tech-edge">Arquitetura de Eventos</strong>: Use o Kafka para que seus serviços se comuniquem sem um depender diretamente da saúde do outro.</li>
+                <li><strong class="tech-node">gRPC</strong>: Uma forma ultra-rápida de comunicação entre servidores usando Protocol Buffers da Google.</li>
+            </ul>
+
+            <h2 class="tech-sec">6. Testes e Qualidade de Código</h2>
+            <p>Um sistema que cai não serve para nada:</p>
+            <ul>
+                <li><strong class="tech-js">Jest & Vitest</strong>: Testes unitários para garantir que cada pequena parte do seu código funciona.</li>
+                <li><strong class="tech-go">Load Testing</strong>: Use ferramentas como o <strong>k6</strong> para simular 100 mil usuários simultâneos e ver se seu servidor aguenta.</li>
+            </ul>
+
+            <h2>Conclusão</h2>
+            <p>Comece pelo <span class="tech-node">Node.js</span>, domine o <span class="tech-db">SQL</span> e depois evolua para <span class="tech-cloud">Docker</span> e <span class="tech-go">Go</span>.</p>
+        </div>
+    </article>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 devsource. Código e performance. 🚀</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membro VIP | devsource</title>
+    <link rel="stylesheet" href="../styles/global.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        .vip-page { min-height: 100vh; display: grid; grid-template-columns: 1.2fr 1fr; background: var(--bg); }
+        
+        /* Lado Esquerdo: Benefícios */
+        .vip-info { 
+            padding: 80px; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            border-right: 1px solid var(--accents-2);
+        }
+        .vip-info h1 { font-size: 4rem; font-weight: 800; letter-spacing: -3px; line-height: 1; margin-bottom: 30px; }
+        .vip-info h1 span { color: var(--primary); }
+        .vip-perks { list-style: none; margin-top: 40px; }
+        .vip-perks li { 
+            display: flex; 
+            align-items: center; 
+            gap: 15px; 
+            margin-bottom: 25px; 
+            color: var(--accents-5); 
+            font-size: 1.1rem; 
+        }
+        .vip-perks li i { color: var(--primary); font-size: 1.2rem; }
+
+        /* Lado Direito: Formulário */
+        .vip-form-container { 
+            padding: 80px; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            background: var(--accents-1);
+        }
+        .vip-form-box { max-width: 400px; width: 100%; margin: 0 auto; }
+        .form-header { margin-bottom: 40px; }
+        .form-header h2 { font-size: 1.8rem; font-weight: 700; letter-spacing: -1px; }
+        .form-header p { color: var(--accents-5); margin-top: 10px; }
+
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-size: 0.8rem; font-weight: 600; color: var(--accents-5); margin-bottom: 8px; text-transform: uppercase; }
+        .form-group input { 
+            width: 100%; background: var(--bg); border: 1px solid var(--accents-2); border-radius: 6px; 
+            padding: 12px; color: var(--fg); font-family: var(--font-sans); outline: none; transition: 0.2s;
+        }
+        .form-group input:focus { border-color: var(--primary); }
+
+        @media (max-width: 1024px) {
+            .vip-page { grid-template-columns: 1fr; }
+            .vip-info { padding: 60px 20px; border-right: none; border-bottom: 1px solid var(--accents-2); }
+            .vip-form-container { padding: 60px 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+            <a href="../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Início</a></li>
+                <li><a href="./menu.html">Artigos</a></li>
+                <li><a href="./history.html">Sobre</a></li>
+                <li><a href="./contact.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="vip-page">
+        <section class="vip-info">
+            <h1>Torne-se um <br><span>Membro VIP.</span></h1>
+            <p style="color: var(--accents-5); font-size: 1.2rem;">Junte-se a mais de 5.000 desenvolvedores e tenha acesso ao que há de melhor no ecossistema tech e open source.</p>
+            
+            <ul class="vip-perks">
+                <li><i class="fa-solid fa-terminal"></i> Conteúdo técnico exclusivo e antecipado.</li>
+                <li><i class="fa-solid fa-percent"></i> Descontos em parceiros de hardware e stacks.</li>
+                <li><i class="fa-solid fa-comments"></i> Acesso ao canal privado no Discord.</li>
+                <li><i class="fa-solid fa-code"></i> Curadoria semanal de stacks para produtividade.</li>
+            </ul>
+        </section>
+
+        <section class="vip-form-container">
+            <div class="vip-form-box">
+                <header class="form-header">
+                    <h2>Crie sua conta VIP</h2>
+                    <p>Leva menos de 1 minuto para começar.</p>
+                </header>
+
+                <form id="vipForm">
+                    <div class="form-group">
+                        <label>Nome Completo</label>
+                        <input type="text" placeholder="Ex: Linus Torvalds">
+                    </div>
+                    <div class="form-group">
+                        <label>E-mail Principal</label>
+                        <input type="email" placeholder="seu@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Senha de Acesso</label>
+                        <input type="password" placeholder="Mínimo 8 caracteres">
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">Garantir meu Acesso VIP</button>
+                </form>
+
+                <p style="text-align: center; margin-top: 30px; font-size: 0.85rem; color: var(--accents-5);">
+                    Já é VIP? <a href="./login.html" style="color: var(--fg); text-decoration: none; font-weight: 600;">Fazer Login</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-copyright">&copy; 2026 devsource. Todos os direitos reservados. 💻</p>
+        </div>
+    </footer>
+
+</body>
+</html>

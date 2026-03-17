@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trilha Front-end 2026 | devsource</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="../../styles/global.css">
+    <link rel="stylesheet" href="../../styles/post.css">
+</head>
+<body>
+    <nav class="navbar-inner">
+        <div class="container nav-container">
+            <a href="../../../index.html" class="logo">devsource</a>
+            <ul class="nav-links">
+                <li><a href="../../../index.html">Início</a></li>
+                <li><a href="../menu.html">Artigos</a></li>
+                <li><a href="../history.html">Sobre</a></li>
+                <li><a href="../contact.html">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <article class="post-container">
+        <header class="post-header">
+            <span class="post-meta">Guia Completo • 16 Mar, 2026</span>
+            <h1>Trilha Front-end 2026: O Guia Explosivo</h1>
+        </header>
+
+        <img src="../../assets/trilhafront.jpg" class="post-hero-img" alt="Trilha Front-end 2026">
+
+        <div class="post-content">
+            <p>O Front-end em 2026 não é apenas sobre "fazer sites bonitos". É sobre engenharia de interface, performance extrema e acessibilidade. Se você quer sair do básico, este é o seu mapa.</p>
+
+            <h2 class="tech-html">1. HTML5 & Semântica (O Esqueleto Inteligente)</h2>
+            <p>Usar a tag certa é o primeiro passo para um site profissional. Aqui estão as tags estruturais essenciais:</p>
+            <ul>
+                <li><strong class="tech-html">&lt;header&gt;</strong>: Define o cabeçalho da página ou de uma seção.</li>
+                <li><strong class="tech-html">&lt;nav&gt;</strong>: Exclusivo para blocos de links de navegação.</li>
+                <li><strong class="tech-html">&lt;main&gt;</strong>: O conteúdo principal e único do documento.</li>
+                <li><strong class="tech-html">&lt;article&gt;</strong>: Um conteúdo independente (como um post de blog).</li>
+                <li><strong class="tech-html">&lt;section&gt;</strong>: Agrupa conteúdos relacionados dentro de uma página.</li>
+                <li><strong class="tech-html">&lt;footer&gt;</strong>: O rodapé da página ou de uma seção.</li>
+                <li><strong class="tech-html">&lt;img&gt;</strong>: Insere imagens. Sempre use o atributo <code>alt</code> para acessibilidade.</li>
+            </ul>
+
+            <h2 class="tech-css">2. CSS3 Moderno (O Poder do Design Nativo)</h2>
+            <p>Layouts ultra-complexos com poucas linhas de código:</p>
+            <ul>
+                <li><strong class="tech-css">Flexbox (display: flex)</strong>: Alinha elementos em uma única direção.</li>
+                <li><strong class="tech-css">CSS Grid (display: grid)</strong>: Cria grades bidimensionais (linhas e colunas).</li>
+                <li><strong class="tech-css">Custom Properties</strong>: Variáveis (ex: <code>--primary-color</code>).</li>
+                <li><strong class="tech-css">Container Queries</strong>: Componentes que se adaptam ao tamanho do pai.</li>
+                <li><strong class="tech-css">clamp()</strong>: Tipografia responsiva mágica.</li>
+                <li><strong class="tech-css">backdrop-filter</strong>: Efeito de vidro embaçado (Blur).</li>
+            </ul>
+
+            <h2 class="tech-js">3. JavaScript (ES6+) e TypeScript (O Cérebro Seguro)</h2>
+            <p>O cérebro do seu site, agora com segurança total:</p>
+            <ul>
+                <li><strong class="tech-js">Arrow Functions</strong>: Sintaxe curta para funções modernas.</li>
+                <li><strong class="tech-js">Destructuring</strong>: Extração limpa de dados de objetos e arrays.</li>
+                <li><strong class="tech-js">Async / Await</strong>: A forma moderna de buscar dados (Fetch).</li>
+                <li><strong class="tech-js">Optional Chaining (?.)</strong>: Evita que o código quebre se um dado faltar.</li>
+                <li><strong class="tech-js">TypeScript Interfaces</strong>: Define o "formato" dos seus dados.</li>
+            </ul>
+
+            <h2 class="tech-react">4. Frameworks: A Trindade de 2026</h2>
+            <ul>
+                <li><strong class="tech-react">React</strong>: A base da componentização e estados.</li>
+                <li><strong class="tech-react">Next.js</strong>: O rei do Full-stack com Server Components e SEO.</li>
+                <li><strong class="tech-astro">Astro</strong>: Performance imbatível para sites de conteúdo.</li>
+            </ul>
+
+            <div class="code-block">
+                <span class="code-comment">// Código moderno com TypeScript</span><br>
+                <span class="code-keyword">const</span> <span class="code-func">loadData</span> = <span class="code-keyword">async</span> () => {<br>
+                &nbsp;&nbsp;<span class="code-keyword">const</span> res = <span class="code-keyword">await</span> <span class="code-func">fetch</span>(<span class="code-string">'/api/tech'</span>);<br>
+                &nbsp;&nbsp;<span class="code-keyword">return</span> <span class="code-keyword">await</span> res.json();<br>
+                };
+            </div>
+
+            <h2 class="tech-react">5. Gerenciamento de Estado (O Fluxo de Dados)</h2>
+            <p>Em aplicações grandes, saber para onde os dados vão é vital:</p>
+            <ul>
+                <li><strong class="tech-react">Zustand & Jotai</strong>: As alternativas modernas e leves ao Redux. Fáceis de aprender e extremamente rápidas.</li>
+                <li><strong class="tech-js">TanStack Query (React Query)</strong>: O padrão para gerenciar dados vindos de APIs, cuidando de cache e loading automaticamente.</li>
+            </ul>
+
+            <h2 class="tech-astro">6. Micro-frontends (Escalabilidade de Time)</h2>
+            <p>Grandes empresas dividem o site em pedaços menores gerenciados por times diferentes:</p>
+            <ul>
+                <li><strong class="tech-astro">Module Federation</strong>: Permite que um app React carregue um componente de outro app React em tempo de execução.</li>
+            </ul>
+
+            <h2 class="tech-perf">7. Performance Avançada</h2>
+            <p>O Google prioriza sites que carregam rápido e são estáveis:</p>
+            <ul>
+                <li><strong class="tech-perf">LCP</strong>: Tempo de carregamento da maior imagem.</li>
+                <li><strong class="tech-perf">CLS</strong>: Estabilidade visual (evite elementos pulando).</li>
+            </ul>
+
+            <h2>Conclusão</h2>
+            <p>Domine a base na ordem: <span class="tech-html">HTML</span> -> <span class="tech-css">CSS</span> -> <span class="tech-js">JS</span> -> <span class="tech-react">React</span>.</p>
+        </div>
+    </article>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 devsource. Onde o conhecimento é aberto. 🚀</p>
+        </div>
+    </footer>
+</body>
+</html>
